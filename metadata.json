@@ -1,0 +1,5 @@
+{
+  "name": "Asistente de Formulario I-130 para Cónyuge",
+  "description": "Una aplicación para ayudar a recopilar la información necesaria para el Formulario I-130 de USCIS para la petición de un cónyuge por parte de un Residente Permanente Legal. Esta herramienta no constituye asesoramiento legal.",
+  "requestFramePermissions": []
+}
