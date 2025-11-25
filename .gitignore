@@ -10,7 +10,20 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+
+# dependencias y builds
+node_modules
+dist
+
+# configs de entorno (no subir)
+.env
 .env.local
+.env.development
+.env.production
+.env.test
+
+# vercel
+.vercel
 
 # Editor directories and files
 .vscode/*
